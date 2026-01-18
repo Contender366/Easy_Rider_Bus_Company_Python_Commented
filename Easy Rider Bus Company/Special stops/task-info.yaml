@@ -1,0 +1,17 @@
+type: edu
+files:
+  - name: easyrider/easyrider.py
+    visible: true
+    learner_created: false
+  - name: test/__init__.py
+    learner_created: false
+  - name: test/tests.py
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/128/stages/683/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 18 Jan 2026 11:38:54 UTC"
+record: 4
